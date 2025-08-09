@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>g.mمنصه</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: center;
+            background-color: #a12f2f; /* لون الشريط العلوي */
+            padding: 10px 0;
+            position: relative;
+        }
+
+        .dropdown {
+            position: relative;
+            display: inline-block;
+            margin: 0 15px;
+        }
+
+        .dropbtn {
+            background-color: #5e5c5c;
+            color: rgb(252, 252, 252);
+            padding: 14px 20px;
+            font-size: 16px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1;
+        }
+
+        .dropdown-content a {
+            color: black;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            text-align: right;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #ddd;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        .dropdown:hover .dropbtn {
+            background-color: #555;
+        }
+
+        .container {
+            width: 80%;
+            margin: 20px auto;
+            background-color: #fff;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .textarea-container {
+            margin-top: 20px;
+        }
+
+        textarea {
+            width: 100%;
+            height: 500px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+            resize: none;
+            direction: rtl;
+            text-align: right;
+        }
+    </style>
+    <style>
+        body {
+            /* تحديد مسار الصورة */
+            background-image: url('1.jpg'); 
+            
+            /* جعل الصورة تغطي الشاشة بالكامل */
+            background-size: cover;
+            
+            /* منع الصورة من التكرار */
+            background-repeat: no-repeat;
+            
+            /* تثبيت الصورة بحيث لا تتحرك عند التمرير */
+            background-attachment: fixed;
+            
+            /* إضافة لون احتياطي في حال عدم تحميل الصورة */
+            background-color: #cccccc;
+    
+            /* باقي التنسيقات الأخرى للجسم */
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+    
+        
+    </style>
+      <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            text-align: right; 
+        }
+
+        .content-container {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px; 
+        }
+
+        .telegram-image {
+            width: 100px; 
+            height: auto;
+            border-radius: 10px; /* لإضافة زوايا دائرية للصورة */
+            float: left; /* لتحريك الصورة إلى يسار النص */
+            margin-left: 20px; /* مسافة بين الصورة والنص */
+            cursor: pointer;
+        }
+
+        .text-content {
+            flex-grow: 1; /* لجعل النص يملأ المساحة المتبقية */
+        }
+    </style>
+ <style>
+    .text-box {
+        width: 300px;
+        height: 500px;
+        background-color: #3498db; /* لون أزرق */
+        color: white; /* لون النص أبيض */
+        padding: 20px;
+        border: 2px solid #2980b9; /* حدود المربع */
+        float: left; /* يضع المربع على اليسار */
+    }
+</style>
+<style>
+    /* تنسيق عام للصفحة */
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 20px;
+        background-color: #f4f4f4;
+        color: #333;
+    }
+
+    h1 {
+        color: #2c3e50;
+    }
+
+    p {
+        line-height: 1.6;
+    }
+
+    /* تنسيق صندوق وسائل التواصل الاجتماعي */
+    .social-media-box {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background-color: #000;
+        padding: 15px;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+    .social-media-box a {
+        margin-bottom: 10px;
+        display: block;
+    }
+    .social-media-box img {
+        width: 40px;
+        height: 40px;
+        border-radius: 5px;
+        transition: transform 0.5s; /* إضافة تأثير عند تحريك الماوس */
+    }
+    .social-media-box img:hover {
+        transform: scale(1.1); /* تكبير الأيقونة قليلاً عند التمرير */
+    }
+</style>
+
+
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="dropdown">
+            <button class="dropbtn">وزاريات</button>
+            <div class="dropdown-content">
+                <a href="page1-1.html">رياضيات</a>
+                <a href="page1-1.html">عربي</a>
+                <a href="page1-3.html">فيزياء</a>
+                <a href="page1-1.html">كيمياء</a>
+                <a href="page1-3.html">الاحياء</a>
+                <a href="page1-3.html">سلاميه</a>
+                <a href="page1-3.html">انكليزي</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <button class="dropbtn">الكتاب</button>
+            <div class="dropdown-content">
+                <a href="رياضيات كتاب.html">رياضيات</a>
+                <a href="عربي كتاب.html">عربي</a>
+                <a href="كتاب فيزياء.html">فيزياء</a>
+                <a href="الاحياء كتاب.html">الاحياء</a>
+                <a href="كتاب كيمياء.html">كيمياء</a>
+                <a href="كتاباسلاميه.html">سلاميه</a>
+                <a href="كتاب انكليزي.html">انكليزي</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <button class="dropbtn">ملازم</button>
+            <div class="dropdown-content">
+                <a href="تزيل الكتاب.HTML">رياضيات</a>
+                <a href="ملزمه عربي.html">عربي</a>
+                <a href="فيزياء.html">فيزياء</a>
+                <a href="كيمياء.html">كيمياء</a>
+                <a href="الاحياء.html">الاحياء</a>
+                <a href="انكليزي.html">انكليزي</a>
+                <a href="سلاميه.html">سلاميه</a>
+            </div>
+        </div>
+    </div>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            text-align: right; /* لمحاذاة النص من اليمين */
+        }
+
+        .content-container {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px; /* مسافة بين الصورة والنص */
+        }
+
+        .telegram-image {
+            width: 100px; /* حجم متوسط للصورة، يمكنك تعديله */
+            height: auto;
+            border-radius: 10px; /* لإضافة زوايا دائرية للصورة */
+            float: left; /* لتحريك الصورة إلى يسار النص */
+            margin-left: 20px; /* مسافة بين الصورة والنص */
+            cursor: pointer;
+        }
+
+        .text-content {
+            flex-grow: 1; /* لجعل النص يملأ المساحة المتبقية */
+        }
+    </style>
+</head>
+<body>
+
+<div class="content-container">
+    
+    <a href="https://t.me/mohyt758Bot?start=_tgr_H1lsS1JkMTQy" target="_blank">
+        <img src="10.jpg" alt="شعار تيليجرام" class="10.jpg">
+    </a>
+
+    <div class="text-content">
+        <h1>هذا البوت خاص بسادس</h1>
+    </div>
+
+</div>
+</div>
+<div class="text-box">
+    <h2>اعلان</h2>
+    <p>الوزاريات راح تنزيل على البوت </p>
+    <p></p>
+</div>
+<div class="social-media-box">
+    <a href="https://www.tiktok.com/@m.o.h.668?_t=ZS-8yjZwiYPkIR&_r=1" target="_blank">
+        <img src="12.jpg" alt="تيك توك">
+    </a>
+    <a href="https://www.instagram.com/m.o.h288?igsh=eGN6dHZhaXBremR0" target="_blank">
+        <img src="11.jpg" alt="انستغرام">
+    </a>
+</div>
+
+</body>
+</html>
